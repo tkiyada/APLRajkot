@@ -1,0 +1,40 @@
+/* ============================================
+   APP LAYOUT & AMBIENT EFFECTS
+   ============================================ */
+
+.app {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* Ambient Glow Effects */
+.ambient-glow {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ambient-glow-1 {
+  width: 600px;
+  height: 600px;
+  background: rgba(99, 102, 241, 0.08);
+  top: -200px;
+  right: -200px;
+  animation: float 15s ease-in-out infinite;
+}
+
+.ambient-glow-2 {
+  width: 500px;
+  height: 500px;
+  background: rgba(6, 182, 212, 0.06);
+  bottom: -150px;
+  left: -150px;
+  animation: float 20s ease-in-out infinite reverse;
+}
+
+main {
+  position: relative;
+  z-index: var(--z-base);
+}
